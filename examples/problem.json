@@ -1,0 +1,237 @@
+{
+  "context": "synthetic-example|evidence:v1|verifier:fixed-labels-v1|rubric:complete-v1",
+  "header": {
+    "group_id": "synthetic_example",
+    "sessions": {
+      "s1": "2026-01-01"
+    }
+  },
+  "facts": [
+    {
+      "id": "A",
+      "text": "Rae prefers blue.",
+      "sessions": [
+        "s1"
+      ]
+    },
+    {
+      "id": "B",
+      "text": "Rae prefers green.",
+      "sessions": [
+        "s1"
+      ]
+    },
+    {
+      "id": "C",
+      "text": "Rae prefers jazz.",
+      "sessions": [
+        "s1"
+      ]
+    },
+    {
+      "id": "D",
+      "text": "Rae prefers classical music.",
+      "sessions": [
+        "s1"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "id": "atom_A",
+      "record": {
+        "text": "Rae prefers blue.",
+        "sessions": [
+          "s1"
+        ],
+        "fact_ids": [],
+        "source_ids": [
+          "synthetic"
+        ],
+        "entities": [
+          "Rae"
+        ],
+        "hashtags": []
+      },
+      "grounded_context": "synthetic-example|evidence:v1|verifier:fixed-labels-v1|rubric:complete-v1"
+    },
+    {
+      "id": "atom_B",
+      "record": {
+        "text": "Rae prefers green.",
+        "sessions": [
+          "s1"
+        ],
+        "fact_ids": [],
+        "source_ids": [
+          "synthetic"
+        ],
+        "entities": [
+          "Rae"
+        ],
+        "hashtags": []
+      },
+      "grounded_context": "synthetic-example|evidence:v1|verifier:fixed-labels-v1|rubric:complete-v1"
+    },
+    {
+      "id": "atom_C",
+      "record": {
+        "text": "Rae prefers jazz.",
+        "sessions": [
+          "s1"
+        ],
+        "fact_ids": [],
+        "source_ids": [
+          "synthetic"
+        ],
+        "entities": [
+          "Rae"
+        ],
+        "hashtags": []
+      },
+      "grounded_context": "synthetic-example|evidence:v1|verifier:fixed-labels-v1|rubric:complete-v1"
+    },
+    {
+      "id": "atom_D",
+      "record": {
+        "text": "Rae prefers classical music.",
+        "sessions": [
+          "s1"
+        ],
+        "fact_ids": [],
+        "source_ids": [
+          "synthetic"
+        ],
+        "entities": [
+          "Rae"
+        ],
+        "hashtags": []
+      },
+      "grounded_context": "synthetic-example|evidence:v1|verifier:fixed-labels-v1|rubric:complete-v1"
+    },
+    {
+      "id": "blue_green",
+      "record": {
+        "text": "Rae prefers blue and green.",
+        "sessions": [
+          "s1"
+        ],
+        "fact_ids": [],
+        "source_ids": [
+          "synthetic"
+        ],
+        "entities": [
+          "Rae"
+        ],
+        "hashtags": []
+      },
+      "grounded_context": "synthetic-example|evidence:v1|verifier:fixed-labels-v1|rubric:complete-v1"
+    },
+    {
+      "id": "jazz_classical",
+      "record": {
+        "text": "Rae prefers jazz and classical music.",
+        "sessions": [
+          "s1"
+        ],
+        "fact_ids": [],
+        "source_ids": [
+          "synthetic"
+        ],
+        "entities": [
+          "Rae"
+        ],
+        "hashtags": []
+      },
+      "grounded_context": "synthetic-example|evidence:v1|verifier:fixed-labels-v1|rubric:complete-v1"
+    }
+  ],
+  "labels": [
+    {
+      "candidate_id": "atom_A",
+      "fact_id": "A",
+      "label": "ENTAILED"
+    },
+    {
+      "candidate_id": "atom_A",
+      "fact_id": "B",
+      "label": "ABSENT"
+    },
+    {
+      "candidate_id": "atom_A",
+      "fact_id": "C",
+      "label": "ABSENT"
+    },
+    {
+      "candidate_id": "atom_A",
+      "fact_id": "D",
+      "label": "ABSENT"
+    },
+    {
+      "candidate_id": "atom_B",
+      "fact_id": "A",
+      "label": "ABSENT"
+    },
+    {
+      "candidate_id": "atom_B",
+      "fact_id": "B",
+      "label": "ENTAILED"
+    },
+    {
+      "candidate_id": "atom_B",
+      "fact_id": "C",
+      "label": "ABSENT"
+    },
+    {
+      "candidate_id": "atom_B",
+      "fact_id": "D",
+      "label": "ABSENT"
+    },
+    {
+      "candidate_id": "atom_C",
+      "fact_id": "A",
+      "label": "ABSENT"
+    },
+    {
+      "candidate_id": "atom_C",
+      "fact_id": "B",
+      "label": "ABSENT"
+    },
+    {
+      "candidate_id": "atom_C",
+      "fact_id": "C",
+      "label": "ENTAILED"
+    },
+    {
+      "candidate_id": "atom_C",
+      "fact_id": "D",
+      "label": "ABSENT"
+    },
+    {
+      "candidate_id": "atom_D",
+      "fact_id": "A",
+      "label": "ABSENT"
+    },
+    {
+      "candidate_id": "atom_D",
+      "fact_id": "B",
+      "label": "ABSENT"
+    },
+    {
+      "candidate_id": "atom_D",
+      "fact_id": "C",
+      "label": "ABSENT"
+    },
+    {
+      "candidate_id": "atom_D",
+      "fact_id": "D",
+      "label": "ENTAILED"
+    }
+  ],
+  "baseline_ids": [
+    "atom_A",
+    "atom_B",
+    "atom_C",
+    "atom_D"
+  ]
+}

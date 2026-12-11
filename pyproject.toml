@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "compress-memory"
+version = "0.1.0"
+description = "Verified conversational-memory selection with budgeted entailment checks"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+tokens = ["tiktoken>=0.7"]
+
+[project.scripts]
+compress-memory = "compress_memory.cli:main"
+
+[project.urls]
+Repository = "https://github.com/djbu3/Compress"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["compress_memory*"]

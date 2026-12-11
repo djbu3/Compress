@@ -1,0 +1,42 @@
+[
+  {
+    "candidate_id": "blue_green",
+    "fact_id": "A",
+    "label": "ENTAILED"
+  },
+  {
+    "candidate_id": "blue_green",
+    "fact_id": "B",
+    "label": "ENTAILED"
+  },
+  {
+    "candidate_id": "blue_green",
+    "fact_id": "C",
+    "label": "ABSENT"
+  },
+  {
+    "candidate_id": "blue_green",
+    "fact_id": "D",
+    "label": "ABSENT"
+  },
+  {
+    "candidate_id": "jazz_classical",
+    "fact_id": "A",
+    "label": "ABSENT"
+  },
+  {
+    "candidate_id": "jazz_classical",
+    "fact_id": "B",
+    "label": "ABSENT"
+  },
+  {
+    "candidate_id": "jazz_classical",
+    "fact_id": "C",
+    "label": "ENTAILED"
+  },
+  {
+    "candidate_id": "jazz_classical",
+    "fact_id": "D",
+    "label": "ENTAILED"
+  }
+]
